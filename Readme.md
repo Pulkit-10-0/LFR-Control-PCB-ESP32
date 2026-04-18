@@ -16,11 +16,11 @@ A custom-designed PCB for a Line Follower Robot (LFR) integrating ESP32, motor d
 ### PCB Layout
 ![PCB](Images/pcb.png)
 
-### 3D View
+### 3D View (front)
 ![3D](Images/pcb_3d.png)
 
-### Routing
-![Routing](Images/routing.png)
+### 3D View (back)
+![Routing](Images/pcb_3d_.png)
 
 ### Schematic
 ![Schematic](Images/schematic.png)
